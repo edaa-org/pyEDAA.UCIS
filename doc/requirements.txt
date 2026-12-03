@@ -1,8 +1,11 @@
 -r ../requirements.txt
 
+# The extension the documentation uses: pyTooling.Sphinx with its domain 'report'
+pyTooling.Sphinx[reports] ~= 1.1
+
 # Enforce latest version on ReadTheDocs
 sphinx ~= 9.1
-docutils ~= 0.22.0
+# docutils ~= 0.22.0
 docutils_stubs ~= 0.0.22
 
 # ReadTheDocs Theme
@@ -15,4 +18,3 @@ autoapi >= 2.0.1
 sphinx_design ~= 0.7.0
 sphinx-copybutton >= 0.5.2
 sphinx_autodoc_typehints ~= 3.12
-sphinx_reports ~= 0.11.1
