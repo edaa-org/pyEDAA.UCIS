@@ -220,7 +220,7 @@ def main():
 	 * ``if __name__ == "__main__":`` or
 	 * ``console_scripts`` entry point configured via ``setuptools`` in ``setup.py``.
 
-	This function creates an instance of :class:`Program` in a ``try ... except`` environment. Any exception caught is
+	This function creates an instance of :class:`Application` in a ``try ... except`` environment. Any exception caught is
 	formatted and printed before the program returns with a non-zero exit code.
 	"""
 	from sys import argv
