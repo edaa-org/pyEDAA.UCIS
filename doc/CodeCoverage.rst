@@ -1,25 +1,18 @@
-.. _CODECOV:
+Code Coverage
+#############
 
-Code Coverage Report
-####################
+Statement Coverage
+******************
 
-.. grid:: 2
+.. code-block:: Bash
 
-   .. grid-item::
-      :columns: 8
+   # Convert ACDB file into UCDB file (XML format)
+   acdb2xml -i aggregate.acdb -o ucdb.xml
 
-      .. report:code-coverage::
-         :reportid: src
+   # Convert UCDB file into Cobertura format
+   pyedaa-ucis export --ucdb ucdb.xml --cobertura cobertura.xml
 
-   .. grid-item::
-      :columns: 4
+Branch Coverage
+***************
 
-      .. report:code-coverage-legend::
-         :reportid: src
-         :style: vertical-table
-
-----------
-
-Code coverage report generated with `pytest <https://github.com/pytest-dev/pytest>`__,
-`Coverage.py <https://github.com/nedbat/coveragepy/tree/master>`__ and visualized by
-`pyTooling.Sphinx <https://github.com/pyTooling/pyTooling.Sphinx>`__.
+.. note:: Branch coverage isn't supported yet.

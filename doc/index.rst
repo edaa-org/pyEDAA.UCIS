@@ -153,8 +153,7 @@ The accompanying documentation is licensed under :ref:`Creative Commons - Attrib
    Python Class Reference <pyEDAA.UCIS/pyEDAA.UCIS>
    unittests/index
    coverage/index
-   CodeCoverage
-   Doc. Coverage Report <DocCoverage>
+   Doc. Coverage Report <doccoverage/index>
    Static Type Check Report ➚ <typing/index>
 
 .. Coverage Report ➚ <coverage/index>
