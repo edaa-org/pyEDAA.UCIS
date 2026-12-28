@@ -24,7 +24,6 @@ coverage.xml
 
 # Sphinx documentation
 /doc/_build/
-/doc/_theme/
 /doc/pyEDAA.UCIS/**/*.*
 !/doc/pyEDAA.UCIS/index.rst
 
