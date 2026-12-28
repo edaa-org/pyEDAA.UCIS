@@ -1,2 +1,2 @@
-pyTooling[terminal] ~= 10.7
+pyTooling[terminal] ~= 10.10
 lxml ~= 6.2
